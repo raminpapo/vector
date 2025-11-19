@@ -1,0 +1,58 @@
+# Index: lib/codecs/tests/data/avro/generated
+
+**Path**: `lib/codecs/tests/data/avro/generated`
+
+## Documentation Files
+
+- [array.avsc_docs.md](array.avsc_docs.md)
+- [array.avsc_kw.md](array.avsc_kw.md)
+- [boolean.avro_docs.md](boolean.avro_docs.md)
+- [boolean.avro_kw.md](boolean.avro_kw.md)
+- [boolean.avsc_docs.md](boolean.avsc_docs.md)
+- [boolean.avsc_kw.md](boolean.avsc_kw.md)
+- [bytes.avro_docs.md](bytes.avro_docs.md)
+- [bytes.avro_kw.md](bytes.avro_kw.md)
+- [bytes.avsc_docs.md](bytes.avsc_docs.md)
+- [bytes.avsc_kw.md](bytes.avsc_kw.md)
+- [double.avsc_docs.md](double.avsc_docs.md)
+- [double.avsc_kw.md](double.avsc_kw.md)
+- [enum.avro_docs.md](enum.avro_docs.md)
+- [enum.avro_kw.md](enum.avro_kw.md)
+- [enum.avsc_docs.md](enum.avsc_docs.md)
+- [enum.avsc_kw.md](enum.avsc_kw.md)
+- [float.avsc_docs.md](float.avsc_docs.md)
+- [float.avsc_kw.md](float.avsc_kw.md)
+- [int.avsc_docs.md](int.avsc_docs.md)
+- [int.avsc_kw.md](int.avsc_kw.md)
+- [local-timestamp_micros.avsc_docs.md](local-timestamp_micros.avsc_docs.md)
+- [local-timestamp_micros.avsc_kw.md](local-timestamp_micros.avsc_kw.md)
+- [local-timestamp_millis.avsc_docs.md](local-timestamp_millis.avsc_docs.md)
+- [local-timestamp_millis.avsc_kw.md](local-timestamp_millis.avsc_kw.md)
+- [long.avsc_docs.md](long.avsc_docs.md)
+- [long.avsc_kw.md](long.avsc_kw.md)
+- [map.avsc_docs.md](map.avsc_docs.md)
+- [map.avsc_kw.md](map.avsc_kw.md)
+- [record.avro_docs.md](record.avro_docs.md)
+- [record.avro_kw.md](record.avro_kw.md)
+- [record.avsc_docs.md](record.avsc_docs.md)
+- [record.avsc_kw.md](record.avsc_kw.md)
+- [string.avro_docs.md](string.avro_docs.md)
+- [string.avro_kw.md](string.avro_kw.md)
+- [string.avsc_docs.md](string.avsc_docs.md)
+- [string.avsc_kw.md](string.avsc_kw.md)
+- [time_micros.avsc_docs.md](time_micros.avsc_docs.md)
+- [time_micros.avsc_kw.md](time_micros.avsc_kw.md)
+- [timestamp_micros.avsc_docs.md](timestamp_micros.avsc_docs.md)
+- [timestamp_micros.avsc_kw.md](timestamp_micros.avsc_kw.md)
+- [timestamp_millis.avsc_docs.md](timestamp_millis.avsc_docs.md)
+- [timestamp_millis.avsc_kw.md](timestamp_millis.avsc_kw.md)
+- [union.avsc_docs.md](union.avsc_docs.md)
+- [union.avsc_kw.md](union.avsc_kw.md)
+- [uuid.avro_docs.md](uuid.avro_docs.md)
+- [uuid.avro_kw.md](uuid.avro_kw.md)
+- [uuid.avsc_docs.md](uuid.avsc_docs.md)
+- [uuid.avsc_kw.md](uuid.avsc_kw.md)
+
+
+---
+*Generated on 2025-11-19T02:19:50.626769*

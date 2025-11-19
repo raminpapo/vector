@@ -1,0 +1,198 @@
+# Documentation: src/sinks/aws_s3/sink.rs
+
+## File Metadata
+- **Path**: `src/sinks/aws_s3/sink.rs`
+- **Type**: .rs
+- **Size**: 3,953 characters, 138 lines
+- **Words**: ~288 words
+
+## Original Source
+
+```rust
+use std::io;
+
+use bytes::Bytes;
+use chrono::{FixedOffset, Utc};
+use uuid::Uuid;
+use vector_lib::{codecs::encoding::Framer, event::Finalizable, request_metadata::RequestMetadata};
+
+use crate::{
+    codecs::{Encoder, Transformer},
+    event::Event,
+    sinks::{
+        s3_common::{
+            config::S3Options,
+            partitioner::S3PartitionKey,
+            service::{S3Metadata, S3Request},
+        },
+        util::{
+            Compression, RequestBuilder, metadata::RequestMetadataBuilder,
+            request_builder::EncodeResult,
+        },
+    },
+};
+
+#[derive(Clone)]
+pub struct S3RequestOptions {
+    pub bucket: String,
+    pub filename_time_format: String,
+    pub filename_append_uuid: bool,
+    pub filename_extension: Option<String>,
+    pub api_options: S3Options,
+    pub encoder: (Transformer, Encoder<Framer>),
+    pub compression: Compression,
+    pub filename_tz_offset: Option<FixedOffset>,
+}
+
+impl RequestBuilder<(S3PartitionKey, Vec<Event>)> for S3RequestOptions {
+    type Metadata = S3Metadata;
+    type Events = Vec<Event>;
+    type Encoder = (Transformer, Encoder<Framer>);
+    type Payload = Bytes;
+    type Request = S3Request;
+    type Error = io::Error; // TODO: this is ugly.
+
+    fn compression(&self) -> Compression {
+        self.compression
+    }
+
+    fn encoder(&self) -> &Self::Encoder {
+        &self.encoder
+    }
+
+    fn split_input(
+        &self,
+        input: (S3PartitionKey, Vec<Event>),
+    ) -> (Self::Metadata, RequestMetadataBuilder, Self::Events) {
+        let (partition_key, mut events) = input;
+        let builder = RequestMetadataBuilder::from_events(&events);
+
+        let finalizers = events.take_finalizers();
+        let s3_key_prefix = partition_key.key_prefix.clone();
+
+        let metadata = S3Metadata {
+            partition_key,
+            s3_key: s3_key_prefix,
+            finalizers,
+        };
+
+        (metadata, builder, events)
+    }
+
+    fn build_request(
+        &self,
+        mut s3metadata: Self::Metadata,
+        request_metadata: RequestMetadata,
+        payload: EncodeResult<Self::Payload>,
+    ) -> Self::Request {
+        let filename = {
+            let formatted_ts = match self.filename_tz_offset {
+                Some(offset) => Utc::now()
+                    .with_timezone(&offset)
+                    .format(self.filename_time_format.as_str()),
+                None => Utc::now()
+                    .with_timezone(&Utc)
+                    .format(self.filename_time_format.as_str()),
+            };
+
+            if self.filename_append_uuid {
+                format!("{formatted_ts}-{}", Uuid::new_v4().hyphenated())
+            } else {
+                formatted_ts.to_string()
+            }
+        };
+
+        let ssekms_key_id = s3metadata.partition_key.ssekms_key_id.clone();
+        let mut s3_options = self.api_options.clone();
+        s3_options.ssekms_key_id = ssekms_key_id;
+
+        let extension = self
+            .filename_extension
+            .as_ref()
+            .cloned()
+            .unwrap_or_else(|| self.compression.extension().into());
+
+        s3metadata.s3_key = format_s3_key(&s3metadata.s3_key, &filename, &extension);
+
+        S3Request {
+            body: payload.into_payload(),
+            bucket: self.bucket.clone(),
+            metadata: s3metadata,
+            request_metadata,
+            content_encoding: self.compression.content_encoding(),
+            options: s3_options,
+        }
+    }
+}
+
+fn format_s3_key(s3_key: &str, filename: &str, extension: &str) -> String {
+    if extension.is_empty() {
+        format!("{s3_key}{filename}")
+    } else {
+        format!("{s3_key}{filename}.{extension}")
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_format_s3_key() {
+        assert_eq!(
+            "s3_key_filename.txt",
+            format_s3_key("s3_key_", "filename", "txt")
+        );
+        assert_eq!("s3_key_filename", format_s3_key("s3_key_", "filename", ""));
+    }
+}
+
+```
+
+## High-Level Overview
+
+**File Purpose** (from header comments):
+[derive(Clone)]
+
+**Rust Source File**
+
+- Contains 1 struct definition(s)
+- Contains 1 implementation block(s)
+- Contains 6 function(s)
+- Contains 1 test(s)
+- Uses derive macros
+
+## Detailed Walkthrough
+
+- **S3RequestOptions** (struct): Public struct
+
+## Code Structure
+
+**Imports/Dependencies**: 6 import statements
+**Modules**: tests
+
+## Dependencies and Related Files
+
+No explicit file references found.
+
+## Usage Examples
+
+**Tests found**: 1 test functions
+- `test_format_s3_key`
+
+## Performance & Security Notes
+
+**Performance**: Uses cloning operations - verify necessity
+**Performance**: Uses heap-allocated collections
+
+## Testing
+
+**Test Coverage**: Contains 1 unit test(s)
+
+To run tests:
+```bash
+cargo test
+```
+
+---
+*Generated by Repo Book Generator on 2025-11-19T02:19:47.160229*

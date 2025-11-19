@@ -1,0 +1,71 @@
+# Index: src/sinks
+
+**Path**: `src/sinks`
+
+## Subdirectories
+
+- [amqp](amqp/index.md)
+- [appsignal](appsignal/index.md)
+- [aws_cloudwatch_logs](aws_cloudwatch_logs/index.md)
+- [aws_cloudwatch_metrics](aws_cloudwatch_metrics/index.md)
+- [aws_kinesis](aws_kinesis/index.md)
+- [aws_s3](aws_s3/index.md)
+- [aws_s_s](aws_s_s/index.md)
+- [axiom](axiom/index.md)
+- [azure_blob](azure_blob/index.md)
+- [azure_common](azure_common/index.md)
+- [azure_monitor_logs](azure_monitor_logs/index.md)
+- [blackhole](blackhole/index.md)
+- [clickhouse](clickhouse/index.md)
+- [console](console/index.md)
+- [databend](databend/index.md)
+- [datadog](datadog/index.md)
+- [elasticsearch](elasticsearch/index.md)
+- [file](file/index.md)
+- [gcp](gcp/index.md)
+- [gcp_chronicle](gcp_chronicle/index.md)
+- [gcs_common](gcs_common/index.md)
+- [greptimedb](greptimedb/index.md)
+- [honeycomb](honeycomb/index.md)
+- [http](http/index.md)
+- [humio](humio/index.md)
+- [influxdb](influxdb/index.md)
+- [kafka](kafka/index.md)
+- [keep](keep/index.md)
+- [loki](loki/index.md)
+- [mqtt](mqtt/index.md)
+- [nats](nats/index.md)
+- [new_relic](new_relic/index.md)
+- [opentelemetry](opentelemetry/index.md)
+- [postgres](postgres/index.md)
+- [prometheus](prometheus/index.md)
+- [pulsar](pulsar/index.md)
+- [redis](redis/index.md)
+- [s3_common](s3_common/index.md)
+- [sematext](sematext/index.md)
+- [splunk_hec](splunk_hec/index.md)
+- [statsd](statsd/index.md)
+- [util](util/index.md)
+- [vector](vector/index.md)
+- [webhdfs](webhdfs/index.md)
+- [websocket](websocket/index.md)
+- [websocket_server](websocket_server/index.md)
+
+## Documentation Files
+
+- [mezmo.rs_docs.md](mezmo.rs_docs.md)
+- [mezmo.rs_kw.md](mezmo.rs_kw.md)
+- [mod.rs_docs.md](mod.rs_docs.md)
+- [mod.rs_kw.md](mod.rs_kw.md)
+- [opendal_common.rs_docs.md](opendal_common.rs_docs.md)
+- [opendal_common.rs_kw.md](opendal_common.rs_kw.md)
+- [papertrail.rs_docs.md](papertrail.rs_docs.md)
+- [papertrail.rs_kw.md](papertrail.rs_kw.md)
+- [prelude.rs_docs.md](prelude.rs_docs.md)
+- [prelude.rs_kw.md](prelude.rs_kw.md)
+- [socket.rs_docs.md](socket.rs_docs.md)
+- [socket.rs_kw.md](socket.rs_kw.md)
+
+
+---
+*Generated on 2025-11-19T02:19:56.620670*

@@ -1,0 +1,19 @@
+# Keywords: src/common/mod.rs
+
+## Extracted Keywords (2 total)
+
+### Common {#common}
+- **Type**: identifier
+- **Description**: Identifier used in mod.rs
+- **Context**: general
+- **File**: [src/common/mod.rs](mod.rs_docs.md)
+
+### Modules {#modules}
+- **Type**: identifier
+- **Description**: Identifier used in mod.rs
+- **Context**: general
+- **File**: [src/common/mod.rs](mod.rs_docs.md)
+
+
+---
+*Generated on 2025-11-19T02:19:48.578757*

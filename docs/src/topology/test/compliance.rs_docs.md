@@ -1,0 +1,173 @@
+# Documentation: src/topology/test/compliance.rs
+
+## File Metadata
+- **Path**: `src/topology/test/compliance.rs`
+- **Type**: .rs
+- **Size**: 3,915 characters, 121 lines
+- **Words**: ~241 words
+
+## Original Source
+
+```rust
+use std::sync::Arc;
+
+use tokio::sync::oneshot::{Receiver, channel};
+use vector_lib::{
+    config::{ComponentKey, OutputId},
+    event::{Event, EventArray, EventContainer, LogEvent},
+};
+
+use crate::{
+    config::{ConfigBuilder, schema::Definition, unit_test::UnitTestSourceConfig},
+    test_util::{
+        components::assert_transform_compliance,
+        mock::{
+            oneshot_sink,
+            transforms::{NoopTransformConfig, TransformType},
+        },
+        start_topology,
+    },
+    topology::RunningTopology,
+};
+
+async fn create_topology(
+    event: Event,
+    transform_type: TransformType,
+) -> (RunningTopology, Receiver<EventArray>) {
+    let mut builder = ConfigBuilder::default();
+
+    let (tx, rx) = channel();
+
+    builder.add_source(
+        "in",
+        UnitTestSourceConfig {
+            events: vec![event],
+        },
+    );
+    builder.add_transform(
+        "transform",
+        &["in"],
+        NoopTransformConfig::from(transform_type),
+    );
+    builder.add_sink("out", &["transform"], oneshot_sink(tx));
+
+    let config = builder.build().expect("building config should not fail");
+    let (topology, _) = start_topology(config, false).await;
+
+    (topology, rx)
+}
+
+#[tokio::test]
+async fn test_function_transform_single_event() {
+    assert_transform_compliance(async {
+        let mut original_event = Event::Log(LogEvent::from("function transform being tested"));
+
+        let (topology, rx) = create_topology(original_event.clone(), TransformType::Function).await;
+        topology.stop().await;
+
+        let events = rx.await.expect("must get back event from rx");
+        let mut events = events.into_events().collect::<Vec<_>>();
+        assert_eq!(events.len(), 1);
+
+        original_event.set_source_id(Arc::new(ComponentKey::from("in")));
+        original_event.set_upstream_id(Arc::new(OutputId::from("transform")));
+        original_event
+            .metadata_mut()
+            .set_schema_definition(&Arc::new(Definition::default_legacy_namespace()));
+
+        let event = events.remove(0);
+        assert_eq!(original_event, event);
+    })
+    .await;
+}
+
+#[tokio::test]
+async fn test_sync_transform_single_event() {
+    assert_transform_compliance(async {
+        let mut original_event = Event::Log(LogEvent::from("function transform being tested"));
+
+        let (topology, rx) =
+            create_topology(original_event.clone(), TransformType::Synchronous).await;
+        topology.stop().await;
+
+        let events = rx.await.expect("must get back event from rx");
+        let mut events = events.into_events().collect::<Vec<_>>();
+        assert_eq!(events.len(), 1);
+
+        original_event.set_source_id(Arc::new(ComponentKey::from("in")));
+        original_event.set_upstream_id(Arc::new(OutputId::from("transform")));
+        original_event
+            .metadata_mut()
+            .set_schema_definition(&Arc::new(Definition::default_legacy_namespace()));
+
+        let event = events.remove(0);
+        assert_eq!(original_event, event);
+    })
+    .await;
+}
+
+#[tokio::test]
+async fn test_task_transform_single_event() {
+    assert_transform_compliance(async {
+        let mut original_event = Event::Log(LogEvent::from("function transform being tested"));
+
+        let (topology, rx) = create_topology(original_event.clone(), TransformType::Task).await;
+        topology.stop().await;
+
+        let events = rx.await.expect("must get back event from rx");
+        let mut events = events.into_events().collect::<Vec<_>>();
+        assert_eq!(events.len(), 1);
+
+        original_event.set_source_id(Arc::new(ComponentKey::from("in")));
+        original_event.set_upstream_id(Arc::new(OutputId::from("transform")));
+        original_event
+            .metadata_mut()
+            .set_schema_definition(&Arc::new(Definition::default_legacy_namespace()));
+
+        let event = events.remove(0);
+        assert_eq!(original_event, event);
+    })
+    .await;
+}
+
+```
+
+## High-Level Overview
+
+**File Purpose** (from header comments):
+[tokio::test]
+
+**Rust Source File**
+
+- Contains 4 function(s)
+- Uses async/await
+- Async runtime dependencies detected
+
+## Detailed Walkthrough
+
+No public items found.
+
+## Code Structure
+
+**Imports/Dependencies**: 4 import statements
+
+## Dependencies and Related Files
+
+No explicit file references found.
+
+## Usage Examples
+
+No usage examples found in file.
+
+## Performance & Security Notes
+
+**Performance**: Uses cloning operations - verify necessity
+**Performance**: Async operations - requires async runtime
+**Performance**: Uses heap-allocated collections
+
+## Testing
+
+No test information available.
+
+---
+*Generated by Repo Book Generator on 2025-11-19T02:19:46.297793*
