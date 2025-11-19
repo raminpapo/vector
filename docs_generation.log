@@ -1,0 +1,409 @@
+================================================================================
+World's Best Repo Book Generator and Index Builder
+================================================================================
+Repository: /home/user/vector
+Output directory: /home/user/vector/docs
+
+Scanning repository...
+Scanned 13208 files:
+  - Text files: 7988
+  - Binary files: 5220
+  - Large files: 0
+  - Unreadable files: 0
+
+Generating documentation for text files...
+  ERROR: Error processing buf.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/config.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_humio_logs/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_humio_logs/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_humio_logs/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/file_to_blackhole/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/file_to_blackhole/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/file_to_blackhole/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/otlp_http_to_blackhole/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/otlp_http_to_blackhole/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/otlp_http_to_blackhole/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_elasticsearch/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_elasticsearch/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_elasticsearch/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_log2metric_tag_cardinality_limit_blackhole/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_log2metric_tag_cardinality_limit_blackhole/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_log2metric_tag_cardinality_limit_blackhole/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_to_http_json/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_to_http_json/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_to_http_json/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/splunk_hec_indexer_ack_blackhole/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/splunk_hec_indexer_ack_blackhole/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/splunk_hec_indexer_ack_blackhole/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_log2metric_splunk_hec_metrics/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_log2metric_splunk_hec_metrics/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_log2metric_splunk_hec_metrics/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_log2metric_humio_metrics/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_log2metric_humio_metrics/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_log2metric_humio_metrics/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/datadog_agent_remap_datadog_logs_acks/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/datadog_agent_remap_datadog_logs_acks/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/datadog_agent_remap_datadog_logs_acks/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_splunk_hec_logs/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_splunk_hec_logs/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_splunk_hec_logs/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/datadog_agent_remap_datadog_logs/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/datadog_agent_remap_datadog_logs/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/datadog_agent_remap_datadog_logs/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_to_http_noack/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_to_http_noack/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_to_http_noack/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_to_http_acks/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_to_http_acks/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_to_http_acks/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/socket_to_socket_blackhole/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/socket_to_socket_blackhole/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/socket_to_socket_blackhole/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/splunk_hec_to_splunk_hec_logs_acks/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/splunk_hec_to_splunk_hec_logs_acks/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/splunk_hec_to_splunk_hec_logs_acks/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_text_to_http_json/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_text_to_http_json/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_text_to_http_json/vector/vector.yaml: 'set' object is not subscriptable
+Processing file 100/7988: regression/cases/splunk_hec_route_s3/experiment.yaml
+  ERROR: Error processing regression/cases/splunk_hec_route_s3/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/splunk_hec_route_s3/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/splunk_hec_route_s3/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_regex_logs2metric_ddmetrics/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_regex_logs2metric_ddmetrics/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_regex_logs2metric_ddmetrics/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_to_s3/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_to_s3/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/http_to_s3/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_loki/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_loki/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/syslog_loki/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/datadog_agent_remap_blackhole/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/datadog_agent_remap_blackhole/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/datadog_agent_remap_blackhole/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/splunk_hec_to_splunk_hec_logs_noack/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/splunk_hec_to_splunk_hec_logs_noack/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/splunk_hec_to_splunk_hec_logs_noack/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/file_100_to_blackhole/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/file_100_to_blackhole/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/file_100_to_blackhole/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/otlp_grpc_to_blackhole/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/otlp_grpc_to_blackhole/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/otlp_grpc_to_blackhole/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/datadog_agent_remap_blackhole_acks/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/datadog_agent_remap_blackhole_acks/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/datadog_agent_remap_blackhole_acks/vector/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/fluent_elasticsearch/experiment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/fluent_elasticsearch/lading/lading.yaml: 'set' object is not subscriptable
+  ERROR: Error processing regression/cases/fluent_elasticsearch/vector/vector.yaml: 'set' object is not subscriptable
+Processing file 200/7988: vdev/src/utils/cargo.rs
+  ERROR: Error processing .github/audit.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/dependabot.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/actions/setup/action.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/actions/install-vdev/action.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/actions/pull-test-runner/action.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/DISCUSSION_TEMPLATE/q-a.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/regression.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/spelling.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/preview_site_trigger.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/ci-review-trigger.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/gardener_open_pr.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/test-make-command.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/component_features.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/environment.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/vdev_publish.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/nightly.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/compilation-timings.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/semantic.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/unit_mac.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/build-test-runner.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/protobuf.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/msrv.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/publish-homebrew.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/build_preview_sites.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/deny.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/install-sh.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/changelog.yaml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/gardener_issue_comment.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/release.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/labeler.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/custom_builds.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/unit_windows.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/scorecard.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/ci-integration-review.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/gardener_remove_waiting_author.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/gardener_open_issue.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/cli.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/master_merge_queue.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/cross.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/publish.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/integration-test.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/integration.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/cleanup-ghcr-images.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/k8s_e2e.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/create_preview_sites.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/changes.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/workflows/test.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/ISSUE_TEMPLATE/feature.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/ISSUE_TEMPLATE/config.yml: 'set' object is not subscriptable
+  ERROR: Error processing .github/ISSUE_TEMPLATE/bug.yml: 'set' object is not subscriptable
+Processing file 300/7988: lib/k8s-test-framework/src/lock.rs
+Processing file 400/7988: lib/loki-logproto/proto/gogo.proto
+  ERROR: Error processing lib/opentelemetry-proto/src/proto/opentelemetry-proto/opentelemetry/proto/collector/logs/v1/logs_service_http.yaml: 'set' object is not subscriptable
+  ERROR: Error processing lib/opentelemetry-proto/src/proto/opentelemetry-proto/opentelemetry/proto/collector/metrics/v1/metrics_service_http.yaml: 'set' object is not subscriptable
+  ERROR: Error processing lib/opentelemetry-proto/src/proto/opentelemetry-proto/opentelemetry/proto/collector/trace/v1/trace_service_http.yaml: 'set' object is not subscriptable
+Processing file 500/7988: lib/vector-config/src/schema/visitors/human_name.rs
+Processing file 600/7988: lib/codecs/tests/data/native_encoding/proto/pre-v41/0215.pb
+Processing file 700/7988: lib/codecs/tests/data/native_encoding/json/0891.json
+Processing file 800/7988: lib/codecs/tests/data/native_encoding/json/0223.json
+Processing file 900/7988: lib/codecs/tests/data/native_encoding/json/0845.json
+Processing file 1000/7988: lib/codecs/tests/data/native_encoding/json/0339.json
+Processing file 1100/7988: lib/codecs/tests/data/native_encoding/json/0445.json
+Processing file 1200/7988: lib/codecs/tests/data/native_encoding/json/0737.json
+Processing file 1300/7988: lib/codecs/tests/data/native_encoding/json/0987.json
+Processing file 1400/7988: lib/codecs/tests/data/native_encoding/json/0885.json
+Processing file 1500/7988: lib/codecs/tests/data/native_encoding/json/0702.json
+Processing file 1600/7988: lib/codecs/tests/data/native_encoding/json/0320.json
+Processing file 1700/7988: lib/codecs/tests/data/native_encoding/json/pre-v41/0297.json
+Processing file 1800/7988: lib/codecs/tests/data/native_encoding/json/pre-v41/0772.json
+Processing file 1900/7988: lib/codecs/tests/data/native_encoding/json/pre-v41/0412.json
+Processing file 2000/7988: lib/codecs/tests/data/native_encoding/json/pre-v41/0040.json
+Processing file 2100/7988: lib/codecs/tests/data/native_encoding/json/pre-v41/0953.json
+Processing file 2200/7988: lib/codecs/tests/data/native_encoding/json/pre-v41/0628.json
+Processing file 2300/7988: lib/codecs/tests/data/native_encoding/json/pre-v41/0206.json
+Processing file 2400/7988: lib/codecs/tests/data/native_encoding/json/pre-v41/0596.json
+Processing file 2500/7988: lib/codecs/tests/data/native_encoding/json/pre-v41/0050.json
+Processing file 2600/7988: lib/codecs/tests/data/native_encoding/json/pre-v41/0950.json
+Processing file 2700/7988: lib/codecs/tests/data/native_encoding/json/pre-v41/0011.json
+Processing file 2800/7988: lib/codecs/tests/data/native_encoding/json/pre-v34/0202.json
+Processing file 2900/7988: lib/codecs/tests/data/native_encoding/json/pre-v34/0053.json
+Processing file 3000/7988: lib/codecs/tests/data/native_encoding/json/pre-v34/0457.json
+Processing file 3100/7988: lib/codecs/tests/data/native_encoding/json/pre-v34/0068.json
+Processing file 3200/7988: lib/codecs/tests/data/native_encoding/json/pre-v34/0812.json
+Processing file 3300/7988: lib/codecs/tests/data/native_encoding/json/pre-v34/0992.json
+Processing file 3400/7988: lib/codecs/tests/data/native_encoding/json/pre-v34/0965.json
+Processing file 3500/7988: lib/codecs/tests/data/native_encoding/json/pre-v34/0851.json
+Processing file 3600/7988: lib/codecs/tests/data/native_encoding/json/pre-v34/0834.json
+Processing file 3700/7988: lib/codecs/tests/data/native_encoding/json/pre-v34/0005.json
+Processing file 3800/7988: lib/codecs/tests/data/native_encoding/json/pre-v24/0798.json
+Processing file 3900/7988: lib/codecs/tests/data/native_encoding/json/pre-v24/0713.json
+Processing file 4000/7988: lib/codecs/tests/data/native_encoding/json/pre-v24/1013.json
+Processing file 4100/7988: lib/codecs/tests/data/native_encoding/json/pre-v24/0600.json
+Processing file 4200/7988: lib/codecs/tests/data/native_encoding/json/pre-v24/0441.json
+Processing file 4300/7988: lib/codecs/tests/data/native_encoding/json/pre-v24/0811.json
+Processing file 4400/7988: lib/codecs/tests/data/native_encoding/json/pre-v24/1015.json
+Processing file 4500/7988: lib/codecs/tests/data/native_encoding/json/pre-v24/0745.json
+Processing file 4600/7988: lib/codecs/tests/data/native_encoding/json/pre-v24/0797.json
+Processing file 4700/7988: lib/codecs/tests/data/native_encoding/json/pre-v24/1019.json
+Processing file 4800/7988: lib/codecs/src/encoding/format/mod.rs
+Processing file 4900/7988: lib/vector-core/src/vrl.rs
+Processing file 5000/7988: lib/vector-api-client/src/gql/meta.rs
+  ERROR: Error processing proto/vector/buf.yaml: 'set' object is not subscriptable
+  ERROR: Error processing aqua/aqua.yaml: 'set' object is not subscriptable
+  ERROR: Error processing website/.htmltest.external.yml: 'set' object is not subscriptable
+  ERROR: Error processing website/.htmltest.yml: 'set' object is not subscriptable
+Processing file 5100/7988: website/content/en/docs/reference/configuration/sinks/keep.md
+Processing file 5200/7988: website/content/en/docs/reference/configuration/sources/demo_logs.md
+Processing file 5300/7988: website/content/en/highlights/2024-05-07-0-38-0-upgrade-guide.md
+Processing file 5400/7988: website/content/en/highlights/2021-11-18-implicit-namespacing.md
+Processing file 5500/7988: website/content/en/releases/0.19.0.md
+Processing file 5600/7988: website/layouts/shortcodes/api/endpoints.html
+Processing file 5700/7988: website/layouts/blog/section.html
+  ERROR: Error processing website/data/redirects.yaml: 'set' object is not subscriptable
+Processing file 5800/7988: website/cue/reference/remap/literals/boolean.cue
+Processing file 5900/7988: website/cue/reference/remap/functions/strlen.cue
+Processing file 6000/7988: website/cue/reference/remap/functions/filter.cue
+Processing file 6100/7988: website/cue/reference/components/amqp.cue
+Processing file 6200/7988: website/cue/reference/components/sinks/humio_logs.cue
+Processing file 6300/7988: website/cue/reference/components/sources/demo_logs.cue
+Processing file 6400/7988: website/cue/reference/releases/0.43.1.cue
+Processing file 6500/7988: website/cue/reference/administration/roles/agent.cue
+  ERROR: Error processing tests/e2e/opentelemetry-metrics/data/collector-sink.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/opentelemetry-metrics/data/vector_otlp.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/opentelemetry-metrics/data/collector-source.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/opentelemetry-metrics/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/opentelemetry-metrics/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/datadog-logs/data/agent_only.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/datadog-logs/data/agent_vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/datadog-logs/data/logs.conf.d/custom_logs.d/conf.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/datadog-logs/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/datadog-logs/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/opentelemetry-logs/data/collector-sink.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/opentelemetry-logs/data/vector_otlp.yaml: 'set' object is not subscriptable
+Processing file 6600/7988: tests/e2e/opentelemetry-logs/data/collector-source.yaml
+  ERROR: Error processing tests/e2e/opentelemetry-logs/data/collector-source.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/opentelemetry-logs/data/vector_default.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/opentelemetry-logs/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/opentelemetry-logs/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/datadog-metrics/data/agent_only.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/datadog-metrics/data/agent_vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/datadog-metrics/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/e2e/datadog-metrics/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/behavior/formats/simple.yml: 'set' object is not subscriptable
+  ERROR: Error processing tests/behavior/formats/simple.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/kafka/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/kafka/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/opentelemetry/data/config.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/opentelemetry/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/opentelemetry/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/logstash/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/logstash/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/webhdfs/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/webhdfs/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/axiom/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/nats/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/nats/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/eventstoredb/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/eventstoredb/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/postgres/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/postgres/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/loki/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/loki/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/aws/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/aws/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/dnstap/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/dnstap/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/datadog-logs/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/datadog-agent/data/conf.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/datadog-agent/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/datadog-agent/config/compose.yaml: 'set' object is not subscriptable
+Processing file 6700/7988: tests/integration/fluent/data/fluentd-plain.conf
+  ERROR: Error processing tests/integration/fluent/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/datadog-traces/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/datadog-traces/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/influxdb/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/influxdb/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/mqtt/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/mqtt/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/nginx/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/nginx/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/shutdown/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/shutdown/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/docker-logs/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/humio/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/humio/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/amqp/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/amqp/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/http-client/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/http-client/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/splunk/data/default.yml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/splunk/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/splunk/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/gcp/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/gcp/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/greptimedb/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/greptimedb/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/databend/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/databend/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/appsignal/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/pulsar/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/pulsar/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/redis/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/redis/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/clickhouse/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/clickhouse/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/elasticsearch/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/elasticsearch/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/mongodb/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/mongodb/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/prometheus/data/prometheus.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/prometheus/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/prometheus/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/azure/config/test.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/azure/config/compose.yaml: 'set' object is not subscriptable
+  ERROR: Error processing tests/integration/datadog-metrics/config/test.yaml: 'set' object is not subscriptable
+Processing file 6800/7988: tests/data/ca/intermediate_server/index.txt.attr
+  ERROR: Error processing tests/data/cmd/config/config_1.yaml: 'set' object is not subscriptable
+Processing file 6900/7988: testing/github-12069/config-wrong-http-big-buffer.toml
+Processing file 7000/7988: src/transforms/tag_cardinality_limit/config.rs
+Processing file 7100/7988: src/sinks/opentelemetry/mod.rs
+Processing file 7200/7988: src/sinks/datadog/traces/mod.rs
+Processing file 7300/7988: src/sinks/splunk_hec/logs/integration_tests.rs
+Processing file 7400/7988: src/sinks/appsignal/sink.rs
+Processing file 7500/7988: src/internal_events/journald.rs
+Processing file 7600/7988: src/sources/aws_ecs_metrics/mod.rs
+Processing file 7700/7988: src/sources/exec/mod.rs
+Processing file 7800/7988: distribution/systemd/vector.service
+  ERROR: Error processing distribution/kubernetes/vector-aggregator/configmap.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-aggregator/service.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-aggregator/statefulset.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-aggregator/kustomization.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-aggregator/service-headless.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-aggregator/serviceaccount.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-agent/configmap.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-agent/kustomization.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-agent/daemonset.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-agent/service-headless.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-agent/serviceaccount.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-agent/rbac.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-stateless-aggregator/deployment.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-stateless-aggregator/configmap.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-stateless-aggregator/service.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-stateless-aggregator/kustomization.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-stateless-aggregator/service-headless.yaml: 'set' object is not subscriptable
+  ERROR: Error processing distribution/kubernetes/vector-stateless-aggregator/serviceaccount.yaml: 'set' object is not subscriptable
+Processing file 7900/7988: rfcs/2020-04-15-2341-wasm-plugins.md
+  ERROR: Error processing config/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/file_to_prometheus.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/stdio.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/es_s3_hybrid.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/prometheus_to_console.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/environment_variables.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/file_to_cloudwatch_metrics.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/wrapped_json.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/varint_framing_protobuf.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/namespacing/vector.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/namespacing/transforms/apache_sample.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/namespacing/transforms/apache_parser.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/namespacing/sinks/s3_archives.yaml: 'set' object is not subscriptable
+  ERROR: Error processing config/examples/namespacing/sinks/es_cluster.yaml: 'set' object is not subscriptable
+Processing file 7988/7988: config/examples/namespacing/sources/apache_logs.yaml
+  ERROR: Error processing config/examples/namespacing/sources/apache_logs.yaml: 'set' object is not subscriptable
+
+Completed documentation for 7721 files
+
+Generating folder documentation...
+Created documentation for 695 folders
+
+Generating global keywords index...
+Global keywords index created with 31389 unique keywords
+
+Generating global index...
+Global index created
+
+Generating comprehensive book...
+Comprehensive book created
+
+Generating verification report...
+Verification report created
+
+Generating manifest...
+Manifest created
+
+Generating docs README...
+README created
+
+================================================================================
+DOCUMENTATION GENERATION COMPLETE
+================================================================================
+{
+  "repo_source": "http://local_proxy@127.0.0.1:20206/git/raminpapo/vector",
+  "repo_fingerprint": "16429fa70de7b240e3c2034fcdc9ec05eba150a7",
+  "files_scanned": 13208,
+  "docs_created": 17533,
+  "words_estimated": 6015170,
+  "bytes_written": 80822531,
+  "errors": [
+    "Error processing buf.yaml: 'set' object is not subscriptable",
+    "Error processing regression/config.yaml: 'set' object is not subscriptable",
+    "Error processing regression/cases/syslog_humio_logs/experiment.yaml: 'set' object is not subscriptable",
+    "Error processing regression/cases/syslog_humio_logs/lading/lading.yaml: 'set' object is not subscriptable",
+    "Error processing regression/cases/syslog_humio_logs/vector/vector.yaml: 'set' object is not subscriptable",
+    "Error processing regression/cases/file_to_blackhole/experiment.yaml: 'set' object is not subscriptable",
+    "Error processing regression/cases/file_to_blackhole/lading/lading.yaml: 'set' object is not subscriptable",
+    "Error processing regression/cases/file_to_blackhole/vector/vector.yaml: 'set' object is not subscriptable",
+    "Error processing regression/cases/otlp_http_to_blackhole/experiment.yaml: 'set' object is not subscriptable",
+    "Error processing regression/cases/otlp_http_to_blackhole/lading/lading.yaml: 'set' object is not subscriptable"
+  ]
+}
+
